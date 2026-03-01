@@ -1,0 +1,34 @@
+{
+  // Unity C# 开发配置
+  "omnisharp.useModernNet": true,
+  "omnisharp.enableRoslynAnalyzers": true,
+  "omnisharp.enableEditorConfigSupport": true,
+  
+  // C# 配置
+  "csharp.semanticHighlighting.enabled": true,
+  "csharp.inlayHints.enableInlayHintsForTypes": true,
+  "csharp.inlayHints.enableInlayHintsForParameters": true,
+  
+  // Unity 特定配置
+  "files.exclude": {
+    "**/.DS_Store": true,
+    "**/Library": true,
+    "**/Temp": true,
+    "**/obj": true,
+    "**/Build": true,
+    "**/Builds": true
+  },
+  
+  // 文件关联
+  "files.associations": {
+    "*.cs": "csharp"
+  },
+  
+  // 编辑器配置
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll": "explicit",
+    "source.organizeImports": "explicit"
+  },
+  "dotnet.completion.showCompletionItemsFromUnimportedNamespaces": true
+}
